@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Pet Virtual</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <button id="theme-toggle-btn" class="theme-toggle-btn">
+            <span>☀️</span>
+        </button>
+
+        <h1>Meu Pet Virtual</h1>
+
+        <div class="pet-display-area">
+            <img id="pet-image" src="https://placehold.co/200x200/ADD8E6/000000?text=PET" alt="Seu Pet Virtual">
+            <p id="pet-name" class="pet-name">Buddy</p>
+        </div>
+
+        <div class="status-section">
+            <h2>Status do Pet</h2>
+            <div class="status-texts">
+                <span id="hunger-text">100%</span>
+                <span id="happiness-text">100%</span>
+                <span id="energy-text">100%</span>
+                <span id="hygiene-text">100%</span>
+            </div>
+            <div class="status-bar-group">
+                <label>Fome:</label>
+                <div class="bar-container">
+                    <div id="hunger-bar" class="status-bar hunger-bar"></div>
+                </div>
+            </div>
+
+            <div class="status-bar-group">
+                <label>Felicidade:</label>
+                <div class="bar-container">
+                    <div id="happiness-bar" class="status-bar happiness-bar"></div>
+                </div>
+            </div>
+            
+            <div class="status-bar-group">
+                <label>Energia:</label>
+                <div class="bar-container">
+                    <div id="energy-bar" class="status-bar energy-bar"></div>
+                </div>
+            </div>
+
+            <div class="status-bar-group">
+                <label>Higiene:</label>
+                <div class="bar-container">
+                    <div id="hygiene-bar" class="status-bar hygiene-bar"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="level-section">
+            <h2>Progresso</h2>
+            <div class="status-bar-group">
+                <label>Nível:</label>
+                <span id="pet-level" class="status-text level-text">1</span>
+            </div>
+            <div class="status-bar-group">
+                <label>XP:</label>
+                <div class="bar-container">
+                    <div id="xp-bar" class="status-bar xp-bar"></div>
+                </div>
+                <span id="xp-text" class="status-text">0/100 XP</span>
+            </div>
+        </div>
+
+        <div class="actions-section">
+            <h2>Ações</h2>
+            <div class="action-buttons">
+                <button id="feed-btn" class="action-button">Alimentar</button>
+                <button id="play-btn" class="action-button">Brincar</button>
+                <button id="clean-btn" class="action-button">Limpar</button>
+                <button id="sleep-btn" class="action-button">Fazer Dormir</button>
+            </div>
+        </div>
+
+        <div id="message-box" class="modal">
+            <div class="modal-content">
+                <p id="message-text"></p>
+                <button id="close-message-btn" class="action-button">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="minigame-container" class="minigame-container hidden">
+        <h2>Alimentação Rápida!</h2>
+        <div class="timer-score">
+            <p>Tempo: <span id="minigame-timer">30s</span></p>
+            <p>Pontos: <span id="minigame-score">0</span></p>
+        </div>
+        <div id="game-area" class="game-area"></div>
+        <div class="minigame-actions">
+            <button id="minigame-start-btn" class="action-button">Começar!</button>
+            <button id="minigame-end-btn" class="action-button hidden">Parar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
